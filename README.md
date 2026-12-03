@@ -37,7 +37,7 @@ Timings depend on the machine (these were measured on a 2-core cloud container).
 3. Open `Covertype_DT_vs_RF.ipynb` and run all cells.
 
 ## Files
-- `Lab_Exam_02_Covertype_DT_vs_RF.ipynb`: executed notebook with code, outputs, charts and conclusion
+- `Covertype_DT_vs_RF.ipynb`: executed notebook with code, outputs, charts and conclusion
 - `README.md`: this file
 
 ## Tech stack
