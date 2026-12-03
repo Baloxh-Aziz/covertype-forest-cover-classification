@@ -34,7 +34,7 @@ Timings depend on the machine (these were measured on a 2-core cloud container).
 ## Run it
 1. Download `covtype.data.gz` from the [UCI page](https://archive.ics.uci.edu/dataset/31/covertype) and put it next to the notebook (on Google Colab, the first cell asks you to upload it).
 2. Install the requirements: `pip install pandas numpy matplotlib scikit-learn jupyter`
-3. Open `Lab_Exam_02_Covertype_DT_vs_RF.ipynb` and run all cells.
+3. Open `Covertype_DT_vs_RF.ipynb` and run all cells.
 
 ## Files
 - `Lab_Exam_02_Covertype_DT_vs_RF.ipynb`: executed notebook with code, outputs, charts and conclusion
